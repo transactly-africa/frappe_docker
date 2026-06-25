@@ -80,6 +80,8 @@ RUN apt-get update \
     && DEBIAN_FRONTEND=noninteractive apt-get install --no-install-recommends -y \
     # For frappe framework
     wget \
+    # For cloning private apps over SSH (ssh-keyscan + git ssh transport)
+    openssh-client \
     #for building arm64 binaries
     libcairo2-dev \
     libpango1.0-dev \
